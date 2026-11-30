@@ -1,29 +1,34 @@
 <!DOCTYPE html>
 <html lang="en"><head>
-<link href="../favicon.ico" rel="icon">
+<link href="../_assets/images/favicon.ico" rel="icon">
 <script src="../site_libs/clipboard/clipboard.min.js"></script>
 <script src="../site_libs/quarto-html/tabby.min.js"></script>
 <script src="../site_libs/quarto-html/popper.min.js"></script>
 <script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
 <link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
 <link href="../site_libs/quarto-html/light-border.css" rel="stylesheet">
-<link href="../site_libs/quarto-html/quarto-syntax-highlighting-dark-b758ccaa5987ceb1b75504551e579abf.css" rel="stylesheet" id="quarto-text-highlighting-styles">
-<script src="../site_libs/quarto-contrib/qrcodejs-v1.0.0/qrcode.js"></script><meta charset="utf-8">
-  <meta name="generator" content="quarto-1.8.26">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-dark-447e42e69aaa9833c0ba1b986f430b20.css" rel="stylesheet" id="quarto-text-highlighting-styles"><meta charset="utf-8">
+  <meta name="generator" content="quarto-1.11.9">
 
-  <meta name="author" content="Patrick J. Roddy">
+  <meta name="author" content="Patrick Roddy">
   <meta name="dcterms.date" content="2024-07-23">
-  <title>Patrick J. Roddy – pyOpenSci: My Experience</title>
+  <title>Patrick Roddy – pyOpenSci: My Experience</title>
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, minimal-ui">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <link rel="stylesheet" href="../site_libs/revealjs/dist/reset.css">
   <link rel="stylesheet" href="../site_libs/revealjs/dist/reveal.css">
   <style>
-    code{white-space: pre-wrap;}
+    /* Default styles provided by pandoc.
+    ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+    */
     span.smallcaps{font-variant: small-caps;}
-    div.columns{display: flex; gap: min(4vw, 1.5em);}
-    div.column{flex: auto; overflow-x: auto;}
+    div.columns{display: flex; gap: 1.5em;}
+    div.column{flex: auto;}
+    @media screen {
+    div.columns{gap: min(4vw, 1.5em);}
+    div.column{overflow-x: auto;}
+    }
     div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
     ul.task-list{list-style: none;}
     ul.task-list li input[type="checkbox"] {
@@ -32,21 +37,7 @@
       vertical-align: middle;
     }
   </style>
-  <link rel="stylesheet" href="../site_libs/revealjs/dist/theme/quarto-a7db5b97a638fa93c8e2858bea1b771a.css">
-  <script async="" src="https://www.googletagmanager.com/gtag/js?id=G-SCSTN0WCDT"></script>
-
-  <script type="text/javascript">
-
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-   
-    gtag('consent', 'default', {
-      'ad_storage': 'denied',
-      'analytics_storage': 'denied'
-    });
-  gtag('config', 'G-SCSTN0WCDT', { 'anonymize_ip': true});
-  </script>
+  <link rel="stylesheet" href="../site_libs/revealjs/dist/theme/quarto-bd7ba0e209e2d09f287c51596a00de70.css">
   <link href="../site_libs/revealjs/plugin/quarto-line-highlight/line-highlight.css" rel="stylesheet">
   <link href="../site_libs/revealjs/plugin/reveal-menu/menu.css" rel="stylesheet">
   <link href="../site_libs/revealjs/plugin/reveal-menu/quarto-menu.css" rel="stylesheet">
@@ -138,48 +129,30 @@
       margin-right: 0; 
     }
   </style>
+  <script async="" data-goatcounter="https://paddyroddy-talks.goatcounter.com/count" src="//gc.zgo.at/count.js"></script>
+  <link href="../_assets/json/human.json" rel="human-json">
 </head>
 <body class="quarto-dark">
   <div class="reveal">
     <div class="slides">
 
-<section class="quarto-title-block center">
+<section data-footer="false" class="quarto-title-block center">
   <h1 class="title">pyOpenSci: My Experience</h1>
   <p class="subtitle"><a href="https://www.ucl.ac.uk/arc">ARC Collaborations Hour</a></p>
 
 <div class="quarto-title-authors">
 <div class="quarto-title-author">
 <div class="quarto-title-author-name">
-Patrick J. Roddy 
+Patrick Roddy
 </div>
-</div>
+        <p class="quarto-title-affiliation">
+            <a href="https://www.ucl.ac.uk/advanced-research-computing">UCL ARC</a>
+          </p>
+    </div>
 </div>
 
   <p class="date">2024-07-23</p>
 </section>
-<section class="title-slide slide level1 center" data-menu-title="QR Code">
-<h1></h1>
-<div class="quarto-layout-panel" data-layout="[22,78]">
-<div class="quarto-layout-row">
-<div class="quarto-layout-cell" style="flex-basis: 22.0%;justify-content: flex-start;">
-<p>Scan to view the slides</p>
-</div>
-<div class="quarto-layout-cell" style="flex-basis: 78.0%;justify-content: flex-start;">
-<div id="" class="qrcode"></div>
-<script type="text/javascript">
-(function() {
-  var script = document.currentScript;
-  var qrcode = script.previousElementSibling;
-  qrcode.qrcode = new QRCode(qrcode, {"colorDark":"#ffffff","colorLight":"#000000","height":"550","text":"https://paddyroddy.github.io/talks/pyopensci-my-experience","width":"550"});
-  script.remove();
-})();
-</script>
-    
-</div>
-</div>
-</div>
-</section>
-
 <section>
 <section class="title-slide slide level1 center">
 <h1>The Journal of Open Source Software (JOSS)</h1>
@@ -190,7 +163,7 @@ Patrick J. Roddy
 <div class="quarto-layout-panel" data-layout-ncol="2">
 <div class="quarto-layout-row">
 <div class="quarto-layout-cell" style="flex-basis: 50.0%;justify-content: center;">
-<p><a href="https://joss.theoj.org"><img data-src="figures/joss_logo.png"></a></p>
+<p><a href="https://joss.theoj.org"><img data-src="figures/joss-logo.png"></a></p>
 </div>
 <div class="quarto-layout-cell" style="flex-basis: 50.0%;justify-content: flex-start;">
 <ul>
@@ -228,7 +201,7 @@ Patrick J. Roddy
 <section class="slide level2">
 <h2>My Submission</h2>
 <p><a href="https://joss.theoj.org/papers/55d9cf16a27bf2d3141f0f66c676b7f2"><img data-src="https://joss.theoj.org/papers/55d9cf16a27bf2d3141f0f66c676b7f2/status.svg"></a></p>
-<p><a href="https://joss.theoj.org/papers/10.21105/joss.05221"><img data-src="figures/joss_review.png"></a></p>
+<p><a href="https://joss.theoj.org/papers/10.21105/joss.05221"><img data-src="figures/joss-review.png"></a></p>
 </section></section>
 <section>
 <section class="title-slide slide level1 center">
@@ -248,19 +221,17 @@ Patrick J. Roddy
 </blockquote>
 </div>
 <div class="quarto-layout-cell" style="flex-basis: 25.0%;justify-content: center;">
-<p><img data-src="figures/pyopensci_logo.png"></p>
+<p><img data-src="figures/pyopensci-logo.png"></p>
 </div>
 </div>
 </div>
 </section>
 <section class="slide level2">
 <h2>Pre-Submission Enquiry</h2>
-<p><a href="https://github.com/pyOpenSci/software-submission/issues/148"><img data-src="figures/pyopensci_presubmission.png" style="width:90.0%"></a></p>
-<!-- vale RedHat.TermsWarnings = NO -->
+<p><a href="https://github.com/pyOpenSci/software-submission/issues/148"><img data-src="figures/pyopensci-presubmission.png" style="width:90.0%"></a></p>
 </section>
 <section class="slide level2" data-menu-title="Review Process (i)">
 <h2>Review Process</h2>
-<!-- vale RedHat.TermsWarnings = YES -->
 <p>Documentation:</p>
 <ul class="task-list">
 <li class="fragment"><label><input type="checkbox"><strong>A statement of need</strong> stating problems the software is designed to solve and its target audience in README.</label></li>
@@ -368,7 +339,7 @@ Patrick J. Roddy
 <div class="quarto-layout-panel" data-layout-ncol="2">
 <div class="quarto-layout-row">
 <div class="quarto-layout-cell" style="flex-basis: 50.0%;justify-content: center;">
-<p><a href="https://www.pyopensci.org/python-packages.html"><img data-src="figures/pyopensci_packages.png"></a></p>
+<p><a href="https://www.pyopensci.org/python-packages.html"><img data-src="figures/pyopensci-packages.png"></a></p>
 </div>
 <div class="quarto-layout-cell" style="flex-basis: 50.0%;justify-content: flex-start;">
 <blockquote>
@@ -385,7 +356,7 @@ Patrick J. Roddy
 </section>
 <section class="slide level2">
 <h2>Blog Post (Optional)</h2>
-<p><a href="https://www.pyopensci.org/blog/sleplet-slepian-wavelets"><img data-src="figures/pyopensci_blog.png" style="width:80.0%"></a></p>
+<p><a href="https://www.pyopensci.org/blog/sleplet-slepian-wavelets"><img data-src="figures/pyopensci-blog.png" style="width:80.0%"></a></p>
 </section></section>
 <section>
 <section class="title-slide slide level1 center">
@@ -405,13 +376,29 @@ Patrick J. Roddy
 <section class="title-slide slide level1 center">
 <h1>Talk on <a href="https://quarto.org">quarto</a> next…</h1>
 
+</section>
+
+<section class="title-slide slide level1 center" data-menu-title="QR Code">
+<h1></h1>
+<div class="quarto-layout-panel" data-layout="[55,45]">
+<div class="quarto-layout-row">
+<div class="cell quarto-layout-cell" style="flex-basis: 55.0%;justify-content: flex-start;">
+<p><img alt="QR code linking to this talk's web page." src="https://api.qrserver.com/v1/create-qr-code/?data=https://paddyroddy.github.io/talks/pyopensci-my-experience
+&amp;bgcolor=000000&amp;color=ffffff&amp;size=550x550" style="display:block;margin:auto;width:550px;"></p>
+</div>
+<div class="cell quarto-layout-cell" style="flex-basis: 45.0%;justify-content: flex-start;">
+<p><a href="https://paddyroddy.github.io/talks" class="uri">https://paddyroddy.github.io/talks</a></p>
+</div>
+</div>
+</div>
+
 
 </section>
     </div>
   <div class="quarto-auto-generated-content" style="display: none;">
-<p><img src="../favicon.ico" class="slide-logo"></p>
+<p><img src="../_assets/images/paddy.png" class="slide-logo"></p>
 <div class="footer footer-default">
-<p>pyOpenSci: My Experience - <a href="https://paddyroddy.github.io/talks" class="uri">https://paddyroddy.github.io/talks</a></p>
+<p>pyOpenSci: My Experience</p>
 </div>
 </div></div>
 
@@ -443,7 +430,7 @@ Patrick J. Roddy
 'autoAnimateDuration': 1,
 'autoAnimateUnmatched': true,
 'jumpToSlide': true,
-'menu': {"side":"left","useTextContentForMissingTitles":false,"markers":false,"loadIcons":false,"custom":[{"title":"Tools","icon":"<i class=\"fas fa-gear\"></i>","content":"<ul class=\"slide-menu-items\">\n<li class=\"slide-tool-item active\" data-item=\"0\"><a href=\"#\" onclick=\"RevealMenuToolHandlers.fullscreen(event)\"><kbd>f</kbd> Fullscreen</a></li>\n<li class=\"slide-tool-item\" data-item=\"1\"><a href=\"#\" onclick=\"RevealMenuToolHandlers.speakerMode(event)\"><kbd>s</kbd> Speaker View</a></li>\n<li class=\"slide-tool-item\" data-item=\"2\"><a href=\"#\" onclick=\"RevealMenuToolHandlers.overview(event)\"><kbd>o</kbd> Slide Overview</a></li>\n<li class=\"slide-tool-item\" data-item=\"3\"><a href=\"#\" onclick=\"RevealMenuToolHandlers.togglePdfExport(event)\"><kbd>e</kbd> PDF Export Mode</a></li>\n<li class=\"slide-tool-item\" data-item=\"4\"><a href=\"#\" onclick=\"RevealMenuToolHandlers.toggleScrollView(event)\"><kbd>r</kbd> Scroll View Mode</a></li>\n<li class=\"slide-tool-item\" data-item=\"5\"><a href=\"#\" onclick=\"RevealMenuToolHandlers.keyboardHelp(event)\"><kbd>?</kbd> Keyboard Help</a></li>\n</ul>"}],"openButton":true,"hideMissingTitles":true},
+'menu': {"side":"left","useTextContentForMissingTitles":false,"markers":false,"loadIcons":false,"custom":[{"title":"Tools","icon":"\u003ci class=\"fas fa-gear\">\u003c/i>","content":"\u003cul class=\"slide-menu-items\">\n\u003cli class=\"slide-tool-item active\" data-item=\"0\">\u003ca href=\"#\" onclick=\"RevealMenuToolHandlers.fullscreen(event)\">\u003ckbd>f\u003c/kbd> Fullscreen\u003c/a>\u003c/li>\n\u003cli class=\"slide-tool-item\" data-item=\"1\">\u003ca href=\"#\" onclick=\"RevealMenuToolHandlers.speakerMode(event)\">\u003ckbd>s\u003c/kbd> Speaker View\u003c/a>\u003c/li>\n\u003cli class=\"slide-tool-item\" data-item=\"2\">\u003ca href=\"#\" onclick=\"RevealMenuToolHandlers.overview(event)\">\u003ckbd>o\u003c/kbd> Slide Overview\u003c/a>\u003c/li>\n\u003cli class=\"slide-tool-item\" data-item=\"3\">\u003ca href=\"#\" onclick=\"RevealMenuToolHandlers.togglePdfExport(event)\">\u003ckbd>e\u003c/kbd> PDF Export Mode\u003c/a>\u003c/li>\n\u003cli class=\"slide-tool-item\" data-item=\"4\">\u003ca href=\"#\" onclick=\"RevealMenuToolHandlers.toggleScrollView(event)\">\u003ckbd>r\u003c/kbd> Scroll View Mode\u003c/a>\u003c/li>\n\u003cli class=\"slide-tool-item\" data-item=\"5\">\u003ca href=\"#\" onclick=\"RevealMenuToolHandlers.keyboardHelp(event)\">\u003ckbd>?\u003c/kbd> Keyboard Help\u003c/a>\u003c/li>\n\u003c/ul>"}],"openButton":true,"openButtonLabel":"Slide menu","hideMissingTitles":true},
 'smaller': false,
  
         // Display controls in the bottom right corner
@@ -589,12 +576,17 @@ Patrick J. Roddy
         // The "normal" size of the presentation, aspect ratio will be preserved
         // when the presentation is scaled to fit different resolutions. Can be
         // specified using percentage units.
-        width: 1050,
+        width: 1280,
 
-        height: 700,
+        height: 720,
 
         // Factor of the display size that should remain empty around the content
         margin: 0.1,
+
+        // Bounds for smallest/largest possible scale to apply to content
+        minScale: 0.2,
+
+        maxScale: 4,
 
         math: {
           mathjax: 'https://cdn.jsdelivr.net/npm/mathjax@2.7.9/MathJax.js',
@@ -621,6 +613,37 @@ Patrick J. Roddy
           RevealSearch,
           RevealZoom
         ]
+      });
+    </script>
+    <script type="text/javascript">
+      // Cache DOM elements (initialized after Reveal.js is ready)
+      let slideMenu = null;
+      let logo = null;
+
+      function updateUiVisibility(slide) {
+        const isTitleSlide = slide.indexh === 0;
+
+        const display = isTitleSlide ? "none" : "block";
+
+        // Guard before setting style to prevent runtime errors
+        if (slideMenu) {
+          slideMenu.style.display = display;
+        }
+        if (logo) {
+          logo.style.display = display;
+        }
+      }
+
+      Reveal.addEventListener("ready", (event) => {
+        // Cache DOM elements once Reveal.js is ready
+        slideMenu = document.querySelector("div.slide-menu-button");
+        logo = document.querySelector("img.slide-logo");
+
+        updateUiVisibility(event);
+      });
+
+      Reveal.addEventListener("slidechanged", (event) => {
+        updateUiVisibility(event);
       });
     </script>
     <script id="quarto-html-after-body" type="application/javascript">
@@ -698,7 +721,8 @@ Patrick J. Roddy
               return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
           }
           // Inspect non-navigation links and adorn them if external
-         var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+          window.quartoDecorateExternalLinks = function (root) {
+         var links = (root || window.document).querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
           for (var i=0; i<links.length; i++) {
             const link = links[i];
             if (!isInternal(link.href)) {
@@ -707,10 +731,71 @@ Patrick J. Roddy
               if (link.dataset.originalHref !== undefined) {
                 link.href = link.dataset.originalHref;
               }
+              if (!link.classList.contains('no-external-icon')) {
                 // default icon
                 link.classList.add("external");
+              }
             }
           }
+          };
+          window.quartoDecorateExternalLinks(window.document);
+        // Esc closes the popup (WCAG 1.4.13) and focus leaving both trigger and
+        // popup closes it (WCAG 2.4.11); tippy handles neither for interactive popups.
+        const hideOnEscAndFocusOut = {
+          name: 'hideOnEscAndFocusOut',
+          defaultValue: true,
+          fn(instance) {
+            const dismiss = () => {
+              // A show scheduled by the trigger delay would otherwise reopen it
+              instance.clearDelayTimeouts();
+              instance.hide();
+            };
+            const onKeyDown = (event) => {
+              if (event.key !== 'Escape') {
+                return;
+              }
+              // Keep Esc from also reaching page handlers (e.g. reveal.js overview),
+              // except an open reveal.js slide menu, which Esc should close too.
+              // The menu handles keys only when its keyboard option is on.
+              const menuHandlesEsc = window.Reveal?.getPlugin?.('menu')?.isOpen() &&
+                window.Reveal.getConfig().menu?.keyboard !== false;
+              if (!menuHandlesEsc) {
+                event.stopPropagation();
+              }
+              if (instance.popper.contains(window.document.activeElement)) {
+                // Disabled while refocusing so the focus trigger does not reopen it
+                instance.disable();
+                instance.reference.focus();
+                instance.enable();
+              }
+              dismiss();
+            };
+            const onFocusOut = (event) => {
+              const target = event.relatedTarget;
+              if (target && !instance.reference.contains(target) &&
+                  !instance.popper.contains(target)) {
+                dismiss();
+              }
+            };
+            // On the trigger too: a click trigger (code-annotations: select) has no
+            // blur handling. Attached for the instance's lifetime so leaving the
+            // trigger also cancels a show still pending on the trigger delay.
+            instance.reference.addEventListener('focusout', onFocusOut);
+            return {
+              onShow() {
+                window.document.addEventListener('keydown', onKeyDown, true);
+                instance.popper.addEventListener('focusout', onFocusOut);
+              },
+              onHide() {
+                window.document.removeEventListener('keydown', onKeyDown, true);
+                instance.popper.removeEventListener('focusout', onFocusOut);
+              },
+              onDestroy() {
+                instance.reference.removeEventListener('focusout', onFocusOut);
+              },
+            };
+          },
+        };
         function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
           const config = {
             allowHTML: true,
@@ -724,6 +809,7 @@ Patrick J. Roddy
             interactiveBorder: 10,
             theme: 'light-border',
             placement: 'bottom-start',
+            plugins: [hideOnEscAndFocusOut],
           };
           if (contentFn) {
             config.content = contentFn;

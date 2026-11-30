@@ -1,29 +1,34 @@
 <!DOCTYPE html>
 <html lang="en"><head>
-<link href="../favicon.ico" rel="icon">
+<link href="../_assets/images/favicon.ico" rel="icon">
 <script src="../site_libs/clipboard/clipboard.min.js"></script>
 <script src="../site_libs/quarto-html/tabby.min.js"></script>
 <script src="../site_libs/quarto-html/popper.min.js"></script>
 <script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
 <link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
 <link href="../site_libs/quarto-html/light-border.css" rel="stylesheet">
-<link href="../site_libs/quarto-html/quarto-syntax-highlighting-dark-b758ccaa5987ceb1b75504551e579abf.css" rel="stylesheet" id="quarto-text-highlighting-styles">
-<script src="../site_libs/quarto-contrib/qrcodejs-v1.0.0/qrcode.js"></script><meta charset="utf-8">
-  <meta name="generator" content="quarto-1.8.26">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-dark-447e42e69aaa9833c0ba1b986f430b20.css" rel="stylesheet" id="quarto-text-highlighting-styles"><meta charset="utf-8">
+  <meta name="generator" content="quarto-1.11.9">
 
-  <meta name="author" content="Patrick J. Roddy">
+  <meta name="author" content="Patrick Roddy">
   <meta name="dcterms.date" content="2023-11-14">
-  <title>Patrick J. Roddy – Renovate: Automating Dependency Management</title>
+  <title>Patrick Roddy – Renovate: Automating Dependency Management</title>
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, minimal-ui">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <link rel="stylesheet" href="../site_libs/revealjs/dist/reset.css">
   <link rel="stylesheet" href="../site_libs/revealjs/dist/reveal.css">
   <style>
-    code{white-space: pre-wrap;}
+    /* Default styles provided by pandoc.
+    ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+    */
     span.smallcaps{font-variant: small-caps;}
-    div.columns{display: flex; gap: min(4vw, 1.5em);}
-    div.column{flex: auto; overflow-x: auto;}
+    div.columns{display: flex; gap: 1.5em;}
+    div.column{flex: auto;}
+    @media screen {
+    div.columns{gap: min(4vw, 1.5em);}
+    div.column{overflow-x: auto;}
+    }
     div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
     ul.task-list{list-style: none;}
     ul.task-list li input[type="checkbox"] {
@@ -98,21 +103,7 @@
     code span.vs { color: #abe338; } /* VerbatimString */
     code span.wa { color: #dcc6e0; } /* Warning */
   </style>
-  <link rel="stylesheet" href="../site_libs/revealjs/dist/theme/quarto-a7db5b97a638fa93c8e2858bea1b771a.css">
-  <script async="" src="https://www.googletagmanager.com/gtag/js?id=G-SCSTN0WCDT"></script>
-
-  <script type="text/javascript">
-
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-   
-    gtag('consent', 'default', {
-      'ad_storage': 'denied',
-      'analytics_storage': 'denied'
-    });
-  gtag('config', 'G-SCSTN0WCDT', { 'anonymize_ip': true});
-  </script>
+  <link rel="stylesheet" href="../site_libs/revealjs/dist/theme/quarto-bd7ba0e209e2d09f287c51596a00de70.css">
   <link href="../site_libs/revealjs/plugin/quarto-line-highlight/line-highlight.css" rel="stylesheet">
   <link href="../site_libs/revealjs/plugin/reveal-menu/menu.css" rel="stylesheet">
   <link href="../site_libs/revealjs/plugin/reveal-menu/quarto-menu.css" rel="stylesheet">
@@ -204,48 +195,30 @@
       margin-right: 0; 
     }
   </style>
+  <script async="" data-goatcounter="https://paddyroddy-talks.goatcounter.com/count" src="//gc.zgo.at/count.js"></script>
+  <link href="../_assets/json/human.json" rel="human-json">
 </head>
 <body class="quarto-dark">
   <div class="reveal">
     <div class="slides">
 
-<section class="quarto-title-block center">
+<section data-footer="false" class="quarto-title-block center">
   <h1 class="title">Renovate: Automating Dependency Management</h1>
   <p class="subtitle"><a href="https://www.ucl.ac.uk/arc">ARC Collaborations Hour</a></p>
 
 <div class="quarto-title-authors">
 <div class="quarto-title-author">
 <div class="quarto-title-author-name">
-Patrick J. Roddy 
+Patrick Roddy
 </div>
-</div>
+        <p class="quarto-title-affiliation">
+            <a href="https://www.ucl.ac.uk/advanced-research-computing">UCL ARC</a>
+          </p>
+    </div>
 </div>
 
   <p class="date">2023-11-14</p>
 </section>
-<section class="title-slide slide level1 center" data-menu-title="QR Code">
-<h1></h1>
-<div class="quarto-layout-panel" data-layout="[22,78]">
-<div class="quarto-layout-row">
-<div class="quarto-layout-cell" style="flex-basis: 22.0%;justify-content: flex-start;">
-<p>Scan to view the slides</p>
-</div>
-<div class="quarto-layout-cell" style="flex-basis: 78.0%;justify-content: flex-start;">
-<div id="" class="qrcode"></div>
-<script type="text/javascript">
-(function() {
-  var script = document.currentScript;
-  var qrcode = script.previousElementSibling;
-  qrcode.qrcode = new QRCode(qrcode, {"colorDark":"#ffffff","colorLight":"#000000","height":"550","text":"https://paddyroddy.github.io/talks/renovate-automating-dependency-management","width":"550"});
-  script.remove();
-})();
-</script>
-    
-</div>
-</div>
-</div>
-</section>
-
 <section>
 <section class="title-slide slide level1 center">
 <h1>Introduction</h1>
@@ -290,11 +263,9 @@ Patrick J. Roddy
 <section class="title-slide slide level1 center">
 <h1>Renovate</h1>
 <p><img data-src="figures/renovate.jpg"></p>
-<!-- vale RedHat.TermsWarnings = NO -->
 </section>
 <section class="slide level2" data-menu-title="Why Use Renovate? (i)">
 <h2>Why Use Renovate?</h2>
-<!-- vale RedHat.TermsWarnings = YES -->
 <ul>
 <li class="fragment">Get automated Pull Requests to update your dependencies
 <ul>
@@ -349,65 +320,65 @@ Patrick J. Roddy
 </section>
 <section class="slide level2">
 <h2>Example Config</h2>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb1" data-code-line-numbers="2|3,16|4|5|6,13|7-10|11|12,18-20|14|15|17|21,38|22-27|28-32|33-37"><pre class="sourceCode numberSource json number-lines code-with-copy"><code class="sourceCode json"><span id="cb1-1"><a></a><span class="fu">{</span></span>
-<span id="cb1-2"><a></a>  <span class="er">$schema</span><span class="fu">:</span> <span class="st">"https://docs.renovatebot.com/renovate-schema.json"</span><span class="fu">,</span></span>
-<span id="cb1-3"><a></a>  <span class="er">extends</span><span class="fu">:</span> <span class="ot">[</span></span>
-<span id="cb1-4"><a></a>    <span class="st">"config:best-practices"</span><span class="ot">,</span></span>
-<span id="cb1-5"><a></a>    <span class="st">"schedule:weekdays"</span><span class="ot">,</span></span>
-<span id="cb1-6"><a></a>    <span class="st">":assignAndReview(paddyroddy)"</span><span class="ot">,</span></span>
-<span id="cb1-7"><a></a>    <span class="st">":automergeBranch"</span><span class="ot">,</span></span>
-<span id="cb1-8"><a></a>    <span class="st">":automergeDigest"</span><span class="ot">,</span></span>
-<span id="cb1-9"><a></a>    <span class="st">":automergeMinor"</span><span class="ot">,</span></span>
-<span id="cb1-10"><a></a>    <span class="st">":automergePatch"</span><span class="ot">,</span></span>
-<span id="cb1-11"><a></a>    <span class="st">":disableDependencyDashboard"</span><span class="ot">,</span></span>
-<span id="cb1-12"><a></a>    <span class="st">":enablePreCommit"</span><span class="ot">,</span></span>
-<span id="cb1-13"><a></a>    <span class="st">":label(renovate)"</span><span class="ot">,</span></span>
-<span id="cb1-14"><a></a>    <span class="st">":maintainLockFilesMonthly"</span><span class="ot">,</span></span>
-<span id="cb1-15"><a></a>    <span class="st">":noUnscheduledUpdates"</span><span class="ot">,</span></span>
-<span id="cb1-16"><a></a>  <span class="ot">]</span><span class="fu">,</span></span>
-<span id="cb1-17"><a></a>  <span class="er">commitMessageAction</span><span class="fu">:</span> <span class="st">"Renovate:"</span><span class="fu">,</span></span>
-<span id="cb1-18"><a></a>  <span class="dt">"git-submodules"</span><span class="fu">:</span> <span class="fu">{</span></span>
-<span id="cb1-19"><a></a>    <span class="er">enabled</span><span class="fu">:</span> <span class="kw">true</span><span class="fu">,</span></span>
-<span id="cb1-20"><a></a>  <span class="fu">},</span></span>
-<span id="cb1-21"><a></a>  <span class="er">packageRules</span><span class="fu">:</span> <span class="ot">[</span></span>
-<span id="cb1-22"><a></a>    <span class="fu">{</span></span>
-<span id="cb1-23"><a></a>      <span class="er">description</span><span class="fu">:</span> <span class="st">"Only allow major updates"</span><span class="fu">,</span></span>
-<span id="cb1-24"><a></a>      <span class="er">enabled</span><span class="fu">:</span> <span class="kw">false</span><span class="fu">,</span></span>
-<span id="cb1-25"><a></a>      <span class="er">matchDepNames</span><span class="fu">:</span> <span class="ot">[</span><span class="st">"renovatebot/pre-commit-hooks"</span><span class="ot">]</span><span class="fu">,</span></span>
-<span id="cb1-26"><a></a>      <span class="er">matchUpdateTypes</span><span class="fu">:</span> <span class="ot">[</span><span class="st">"minor"</span><span class="ot">,</span> <span class="st">"patch"</span><span class="ot">,</span> <span class="st">"pin"</span><span class="ot">]</span><span class="fu">,</span></span>
-<span id="cb1-27"><a></a>    <span class="fu">}</span><span class="ot">,</span></span>
-<span id="cb1-28"><a></a>    <span class="fu">{</span></span>
-<span id="cb1-29"><a></a>      <span class="er">description</span><span class="fu">:</span> <span class="st">"Combine updates together"</span><span class="fu">,</span></span>
-<span id="cb1-30"><a></a>      <span class="er">groupName</span><span class="fu">:</span> <span class="st">"paddyroddy/.github"</span><span class="fu">,</span></span>
-<span id="cb1-31"><a></a>      <span class="er">matchDepNames</span><span class="fu">:</span> <span class="ot">[</span><span class="st">"paddyroddy/.github"</span><span class="ot">]</span><span class="fu">,</span></span>
-<span id="cb1-32"><a></a>    <span class="fu">}</span><span class="ot">,</span></span>
-<span id="cb1-33"><a></a>    <span class="fu">{</span></span>
-<span id="cb1-34"><a></a>      <span class="er">description</span><span class="fu">:</span> <span class="st">"Shorten commit titles"</span><span class="fu">,</span></span>
-<span id="cb1-35"><a></a>      <span class="er">commitMessageTopic</span><span class="fu">:</span> <span class="st">"{{depName}}"</span><span class="fu">,</span></span>
-<span id="cb1-36"><a></a>      <span class="er">matchManagers</span><span class="fu">:</span> <span class="ot">[</span><span class="st">"github-actions"</span><span class="ot">,</span> <span class="st">"pre-commit"</span><span class="ot">]</span><span class="fu">,</span></span>
-<span id="cb1-37"><a></a>    <span class="fu">}</span><span class="ot">,</span></span>
-<span id="cb1-38"><a></a>  <span class="ot">]</span><span class="fu">,</span></span>
-<span id="cb1-39"><a></a><span class="fu">}</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb1" data-code-line-numbers="2|3,16|4|5|6,13|7-10|11|12,18-20|14|15|17|21,38|22-27|28-32|33-37"><pre class="sourceCode numberSource json number-lines code-with-copy"><code class="sourceCode json"><span id="cb1-1"><a aria-label="1"></a><span class="fu">{</span></span>
+<span id="cb1-2"><a aria-label="2"></a>  <span class="er">$schema</span><span class="fu">:</span> <span class="st">"https://docs.renovatebot.com/renovate-schema.json"</span><span class="fu">,</span></span>
+<span id="cb1-3"><a aria-label="3"></a>  <span class="er">extends</span><span class="fu">:</span> <span class="ot">[</span></span>
+<span id="cb1-4"><a aria-label="4"></a>    <span class="st">"config:best-practices"</span><span class="ot">,</span></span>
+<span id="cb1-5"><a aria-label="5"></a>    <span class="st">"schedule:weekdays"</span><span class="ot">,</span></span>
+<span id="cb1-6"><a aria-label="6"></a>    <span class="st">":assignAndReview(paddyroddy)"</span><span class="ot">,</span></span>
+<span id="cb1-7"><a aria-label="7"></a>    <span class="st">":automergeBranch"</span><span class="ot">,</span></span>
+<span id="cb1-8"><a aria-label="8"></a>    <span class="st">":automergeDigest"</span><span class="ot">,</span></span>
+<span id="cb1-9"><a aria-label="9"></a>    <span class="st">":automergeMinor"</span><span class="ot">,</span></span>
+<span id="cb1-10"><a aria-label="10"></a>    <span class="st">":automergePatch"</span><span class="ot">,</span></span>
+<span id="cb1-11"><a aria-label="11"></a>    <span class="st">":disableDependencyDashboard"</span><span class="ot">,</span></span>
+<span id="cb1-12"><a aria-label="12"></a>    <span class="st">":enablePreCommit"</span><span class="ot">,</span></span>
+<span id="cb1-13"><a aria-label="13"></a>    <span class="st">":label(renovate)"</span><span class="ot">,</span></span>
+<span id="cb1-14"><a aria-label="14"></a>    <span class="st">":maintainLockFilesMonthly"</span><span class="ot">,</span></span>
+<span id="cb1-15"><a aria-label="15"></a>    <span class="st">":noUnscheduledUpdates"</span><span class="ot">,</span></span>
+<span id="cb1-16"><a aria-label="16"></a>  <span class="ot">]</span><span class="fu">,</span></span>
+<span id="cb1-17"><a aria-label="17"></a>  <span class="er">commitMessageAction</span><span class="fu">:</span> <span class="st">"Renovate:"</span><span class="fu">,</span></span>
+<span id="cb1-18"><a aria-label="18"></a>  <span class="dt">"git-submodules"</span><span class="fu">:</span> <span class="fu">{</span></span>
+<span id="cb1-19"><a aria-label="19"></a>    <span class="er">enabled</span><span class="fu">:</span> <span class="kw">true</span><span class="fu">,</span></span>
+<span id="cb1-20"><a aria-label="20"></a>  <span class="fu">},</span></span>
+<span id="cb1-21"><a aria-label="21"></a>  <span class="er">packageRules</span><span class="fu">:</span> <span class="ot">[</span></span>
+<span id="cb1-22"><a aria-label="22"></a>    <span class="fu">{</span></span>
+<span id="cb1-23"><a aria-label="23"></a>      <span class="er">description</span><span class="fu">:</span> <span class="st">"Only allow major updates"</span><span class="fu">,</span></span>
+<span id="cb1-24"><a aria-label="24"></a>      <span class="er">enabled</span><span class="fu">:</span> <span class="kw">false</span><span class="fu">,</span></span>
+<span id="cb1-25"><a aria-label="25"></a>      <span class="er">matchDepNames</span><span class="fu">:</span> <span class="ot">[</span><span class="st">"renovatebot/pre-commit-hooks"</span><span class="ot">]</span><span class="fu">,</span></span>
+<span id="cb1-26"><a aria-label="26"></a>      <span class="er">matchUpdateTypes</span><span class="fu">:</span> <span class="ot">[</span><span class="st">"minor"</span><span class="ot">,</span> <span class="st">"patch"</span><span class="ot">,</span> <span class="st">"pin"</span><span class="ot">]</span><span class="fu">,</span></span>
+<span id="cb1-27"><a aria-label="27"></a>    <span class="fu">}</span><span class="ot">,</span></span>
+<span id="cb1-28"><a aria-label="28"></a>    <span class="fu">{</span></span>
+<span id="cb1-29"><a aria-label="29"></a>      <span class="er">description</span><span class="fu">:</span> <span class="st">"Combine updates together"</span><span class="fu">,</span></span>
+<span id="cb1-30"><a aria-label="30"></a>      <span class="er">groupName</span><span class="fu">:</span> <span class="st">"paddyroddy/.github"</span><span class="fu">,</span></span>
+<span id="cb1-31"><a aria-label="31"></a>      <span class="er">matchDepNames</span><span class="fu">:</span> <span class="ot">[</span><span class="st">"paddyroddy/.github"</span><span class="ot">]</span><span class="fu">,</span></span>
+<span id="cb1-32"><a aria-label="32"></a>    <span class="fu">}</span><span class="ot">,</span></span>
+<span id="cb1-33"><a aria-label="33"></a>    <span class="fu">{</span></span>
+<span id="cb1-34"><a aria-label="34"></a>      <span class="er">description</span><span class="fu">:</span> <span class="st">"Shorten commit titles"</span><span class="fu">,</span></span>
+<span id="cb1-35"><a aria-label="35"></a>      <span class="er">commitMessageTopic</span><span class="fu">:</span> <span class="st">"{{depName}}"</span><span class="fu">,</span></span>
+<span id="cb1-36"><a aria-label="36"></a>      <span class="er">matchManagers</span><span class="fu">:</span> <span class="ot">[</span><span class="st">"github-actions"</span><span class="ot">,</span> <span class="st">"pre-commit"</span><span class="ot">]</span><span class="fu">,</span></span>
+<span id="cb1-37"><a aria-label="37"></a>    <span class="fu">}</span><span class="ot">,</span></span>
+<span id="cb1-38"><a aria-label="38"></a>  <span class="ot">]</span><span class="fu">,</span></span>
+<span id="cb1-39"><a aria-label="39"></a><span class="fu">}</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="footer">
 <p>See in action: <a href="https://github.com/paddyroddy/.github/blob/main/renovate/default-config.json5" class="uri">https://github.com/paddyroddy/.github/blob/main/renovate/default-config.json5</a></p>
 </div>
 </section>
 <section class="slide level2">
 <h2>Config is Reusable</h2>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb2" data-code-line-numbers="2|4|5|7-13"><pre class="sourceCode numberSource json number-lines code-with-copy"><code class="sourceCode json"><span id="cb2-1"><a></a><span class="fu">{</span></span>
-<span id="cb2-2"><a></a>  <span class="er">$schema</span><span class="fu">:</span> <span class="st">"https://docs.renovatebot.com/renovate-schema.json"</span><span class="fu">,</span></span>
-<span id="cb2-3"><a></a>  <span class="er">extends</span><span class="fu">:</span> <span class="ot">[</span></span>
-<span id="cb2-4"><a></a>    <span class="st">"github&gt;paddyroddy/.github//renovate/default-config.json5"</span><span class="ot">,</span></span>
-<span id="cb2-5"><a></a>    <span class="st">"schedule:monthly"</span><span class="ot">,</span></span>
-<span id="cb2-6"><a></a>  <span class="ot">]</span><span class="fu">,</span></span>
-<span id="cb2-7"><a></a>  <span class="dt">"pre-commit"</span><span class="fu">:</span> <span class="fu">{</span></span>
-<span id="cb2-8"><a></a>    <span class="er">fileMatch</span><span class="fu">:</span> <span class="ot">[</span></span>
-<span id="cb2-9"><a></a>      <span class="st">"precommit/general/general-hooks.yaml"</span><span class="ot">,</span></span>
-<span id="cb2-10"><a></a>      <span class="st">"precommit/latex/latex-hooks.yaml"</span><span class="ot">,</span></span>
-<span id="cb2-11"><a></a>      <span class="st">"precommit/python/python-hooks.yaml"</span><span class="ot">,</span></span>
-<span id="cb2-12"><a></a>    <span class="ot">]</span><span class="fu">,</span></span>
-<span id="cb2-13"><a></a>  <span class="fu">},</span></span>
-<span id="cb2-14"><a></a><span class="fu">}</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb2" data-code-line-numbers="2|4|5|7-13"><pre class="sourceCode numberSource json number-lines code-with-copy"><code class="sourceCode json"><span id="cb2-1"><a aria-label="1"></a><span class="fu">{</span></span>
+<span id="cb2-2"><a aria-label="2"></a>  <span class="er">$schema</span><span class="fu">:</span> <span class="st">"https://docs.renovatebot.com/renovate-schema.json"</span><span class="fu">,</span></span>
+<span id="cb2-3"><a aria-label="3"></a>  <span class="er">extends</span><span class="fu">:</span> <span class="ot">[</span></span>
+<span id="cb2-4"><a aria-label="4"></a>    <span class="st">"github&gt;paddyroddy/.github//renovate/default-config.json5"</span><span class="ot">,</span></span>
+<span id="cb2-5"><a aria-label="5"></a>    <span class="st">"schedule:monthly"</span><span class="ot">,</span></span>
+<span id="cb2-6"><a aria-label="6"></a>  <span class="ot">]</span><span class="fu">,</span></span>
+<span id="cb2-7"><a aria-label="7"></a>  <span class="dt">"pre-commit"</span><span class="fu">:</span> <span class="fu">{</span></span>
+<span id="cb2-8"><a aria-label="8"></a>    <span class="er">fileMatch</span><span class="fu">:</span> <span class="ot">[</span></span>
+<span id="cb2-9"><a aria-label="9"></a>      <span class="st">"precommit/general/general-hooks.yaml"</span><span class="ot">,</span></span>
+<span id="cb2-10"><a aria-label="10"></a>      <span class="st">"precommit/latex/latex-hooks.yaml"</span><span class="ot">,</span></span>
+<span id="cb2-11"><a aria-label="11"></a>      <span class="st">"precommit/python/python-hooks.yaml"</span><span class="ot">,</span></span>
+<span id="cb2-12"><a aria-label="12"></a>    <span class="ot">]</span><span class="fu">,</span></span>
+<span id="cb2-13"><a aria-label="13"></a>  <span class="fu">},</span></span>
+<span id="cb2-14"><a aria-label="14"></a><span class="fu">}</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="footer">
 <p>See in action: <a href="https://github.com/paddyroddy/.github/blob/main/.renovaterc.json5" class="uri">https://github.com/paddyroddy/.github/blob/main/.renovaterc.json5</a></p>
 </div>
@@ -418,12 +389,12 @@ Patrick J. Roddy
 <p><img data-src="../renovate-automating-dependency-management/figures/automerge.png"></p>
 <div class="fragment fade-left">
 <p>It is <strong>highly recommended</strong> to ensure you have tests that will operate on the Renovate branches.</p>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb3"><pre class="sourceCode numberSource yaml number-lines code-with-copy"><code class="sourceCode yaml"><span id="cb3-1"><a></a><span class="fu">on</span><span class="kw">:</span></span>
-<span id="cb3-2"><a></a><span class="at">  </span><span class="fu">push</span><span class="kw">:</span></span>
-<span id="cb3-3"><a></a><span class="at">    </span><span class="fu">branches</span><span class="kw">:</span></span>
-<span id="cb3-4"><a></a><span class="at">      </span><span class="kw">-</span><span class="at"> main</span></span>
-<span id="cb3-5"><a></a><span class="at">      </span><span class="kw">-</span><span class="at"> </span><span class="st">"renovate/**"</span></span>
-<span id="cb3-6"><a></a><span class="at">  </span><span class="fu">pull_request</span><span class="kw">:</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb3"><pre class="sourceCode numberSource yaml number-lines code-with-copy"><code class="sourceCode yaml"><span id="cb3-1"><a aria-label="1"></a><span class="fu">on</span><span class="kw">:</span></span>
+<span id="cb3-2"><a aria-label="2"></a><span class="at">  </span><span class="fu">push</span><span class="kw">:</span></span>
+<span id="cb3-3"><a aria-label="3"></a><span class="at">    </span><span class="fu">branches</span><span class="kw">:</span></span>
+<span id="cb3-4"><a aria-label="4"></a><span class="at">      </span><span class="kw">-</span><span class="at"> main</span></span>
+<span id="cb3-5"><a aria-label="5"></a><span class="at">      </span><span class="kw">-</span><span class="at"> </span><span class="st">"renovate/**"</span></span>
+<span id="cb3-6"><a aria-label="6"></a><span class="at">  </span><span class="fu">pull_request</span><span class="kw">:</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </div>
 </section>
 <section class="slide level2">
@@ -431,10 +402,10 @@ Patrick J. Roddy
 <div class="quarto-layout-panel" data-layout-ncol="2">
 <div class="quarto-layout-row">
 <div class="quarto-layout-cell" style="flex-basis: 50.0%;justify-content: center;">
-<p><img data-src="../renovate-automating-dependency-management/figures/status_checks_1.png"></p>
+<p><img data-src="../renovate-automating-dependency-management/figures/status-checks-1.png"></p>
 </div>
 <div class="fragment fade-left quarto-layout-cell" style="flex-basis: 50.0%;justify-content: center;">
-<p><img data-src="../renovate-automating-dependency-management/figures/status_checks_2.png"></p>
+<p><img data-src="../renovate-automating-dependency-management/figures/status-checks-2.png"></p>
 </div>
 </div>
 </div>
@@ -444,10 +415,10 @@ Patrick J. Roddy
 <div class="quarto-layout-panel" data-layout-ncol="2">
 <div class="quarto-layout-row">
 <div class="quarto-layout-cell" style="flex-basis: 50.0%;justify-content: center;">
-<p><img data-src="figures/pull_requests_1.png"></p>
+<p><img data-src="figures/pull-requests-1.png"></p>
 </div>
 <div class="fragment fade-left quarto-layout-cell" style="flex-basis: 50.0%;justify-content: center;">
-<p><img data-src="figures/pull_requests_2.png"></p>
+<p><img data-src="figures/pull-requests-2.png"></p>
 </div>
 </div>
 </div>
@@ -457,10 +428,10 @@ Patrick J. Roddy
 <div class="quarto-layout-panel" data-layout-ncol="2">
 <div class="quarto-layout-row">
 <div class="quarto-layout-cell" style="flex-basis: 50.0%;justify-content: center;">
-<p><img data-src="figures/logging_1.png"></p>
+<p><img data-src="figures/logging-1.png"></p>
 </div>
 <div class="fragment fade-left quarto-layout-cell" style="flex-basis: 50.0%;justify-content: center;">
-<p><img data-src="figures/logging_2.png"></p>
+<p><img data-src="figures/logging-2.png"></p>
 </div>
 </div>
 </div>
@@ -490,14 +461,28 @@ Patrick J. Roddy
 <h2>Demo Time</h2>
 <p><a href="https://developer.mend.io" class="uri">https://developer.mend.io</a></p>
 <p><img data-src="figures/demo.jpg"></p>
-
-
 </section></section>
+<section class="title-slide slide level1 center" data-menu-title="QR Code">
+<h1></h1>
+<div class="quarto-layout-panel" data-layout="[55,45]">
+<div class="quarto-layout-row">
+<div class="cell quarto-layout-cell" style="flex-basis: 55.0%;justify-content: flex-start;">
+<p><img alt="QR code linking to this talk's web page." src="https://api.qrserver.com/v1/create-qr-code/?data=https://paddyroddy.github.io/talks/renovate-automating-dependency-management
+&amp;bgcolor=000000&amp;color=ffffff&amp;size=550x550" style="display:block;margin:auto;width:550px;"></p>
+</div>
+<div class="cell quarto-layout-cell" style="flex-basis: 45.0%;justify-content: flex-start;">
+<p><a href="https://paddyroddy.github.io/talks" class="uri">https://paddyroddy.github.io/talks</a></p>
+</div>
+</div>
+</div>
+
+
+</section>
     </div>
   <div class="quarto-auto-generated-content" style="display: none;">
-<p><img src="../favicon.ico" class="slide-logo"></p>
+<p><img src="../_assets/images/paddy.png" class="slide-logo"></p>
 <div class="footer footer-default">
-<p>Renovate: Automating Dependency Management - <a href="https://paddyroddy.github.io/talks" class="uri">https://paddyroddy.github.io/talks</a></p>
+<p>Renovate: Automating Dependency Management</p>
 </div>
 </div></div>
 
@@ -529,7 +514,7 @@ Patrick J. Roddy
 'autoAnimateDuration': 1,
 'autoAnimateUnmatched': true,
 'jumpToSlide': true,
-'menu': {"side":"left","useTextContentForMissingTitles":false,"markers":false,"loadIcons":false,"custom":[{"title":"Tools","icon":"<i class=\"fas fa-gear\"></i>","content":"<ul class=\"slide-menu-items\">\n<li class=\"slide-tool-item active\" data-item=\"0\"><a href=\"#\" onclick=\"RevealMenuToolHandlers.fullscreen(event)\"><kbd>f</kbd> Fullscreen</a></li>\n<li class=\"slide-tool-item\" data-item=\"1\"><a href=\"#\" onclick=\"RevealMenuToolHandlers.speakerMode(event)\"><kbd>s</kbd> Speaker View</a></li>\n<li class=\"slide-tool-item\" data-item=\"2\"><a href=\"#\" onclick=\"RevealMenuToolHandlers.overview(event)\"><kbd>o</kbd> Slide Overview</a></li>\n<li class=\"slide-tool-item\" data-item=\"3\"><a href=\"#\" onclick=\"RevealMenuToolHandlers.togglePdfExport(event)\"><kbd>e</kbd> PDF Export Mode</a></li>\n<li class=\"slide-tool-item\" data-item=\"4\"><a href=\"#\" onclick=\"RevealMenuToolHandlers.toggleScrollView(event)\"><kbd>r</kbd> Scroll View Mode</a></li>\n<li class=\"slide-tool-item\" data-item=\"5\"><a href=\"#\" onclick=\"RevealMenuToolHandlers.keyboardHelp(event)\"><kbd>?</kbd> Keyboard Help</a></li>\n</ul>"}],"openButton":true,"hideMissingTitles":true},
+'menu': {"side":"left","useTextContentForMissingTitles":false,"markers":false,"loadIcons":false,"custom":[{"title":"Tools","icon":"\u003ci class=\"fas fa-gear\">\u003c/i>","content":"\u003cul class=\"slide-menu-items\">\n\u003cli class=\"slide-tool-item active\" data-item=\"0\">\u003ca href=\"#\" onclick=\"RevealMenuToolHandlers.fullscreen(event)\">\u003ckbd>f\u003c/kbd> Fullscreen\u003c/a>\u003c/li>\n\u003cli class=\"slide-tool-item\" data-item=\"1\">\u003ca href=\"#\" onclick=\"RevealMenuToolHandlers.speakerMode(event)\">\u003ckbd>s\u003c/kbd> Speaker View\u003c/a>\u003c/li>\n\u003cli class=\"slide-tool-item\" data-item=\"2\">\u003ca href=\"#\" onclick=\"RevealMenuToolHandlers.overview(event)\">\u003ckbd>o\u003c/kbd> Slide Overview\u003c/a>\u003c/li>\n\u003cli class=\"slide-tool-item\" data-item=\"3\">\u003ca href=\"#\" onclick=\"RevealMenuToolHandlers.togglePdfExport(event)\">\u003ckbd>e\u003c/kbd> PDF Export Mode\u003c/a>\u003c/li>\n\u003cli class=\"slide-tool-item\" data-item=\"4\">\u003ca href=\"#\" onclick=\"RevealMenuToolHandlers.toggleScrollView(event)\">\u003ckbd>r\u003c/kbd> Scroll View Mode\u003c/a>\u003c/li>\n\u003cli class=\"slide-tool-item\" data-item=\"5\">\u003ca href=\"#\" onclick=\"RevealMenuToolHandlers.keyboardHelp(event)\">\u003ckbd>?\u003c/kbd> Keyboard Help\u003c/a>\u003c/li>\n\u003c/ul>"}],"openButton":true,"openButtonLabel":"Slide menu","hideMissingTitles":true},
 'smaller': false,
  
         // Display controls in the bottom right corner
@@ -675,12 +660,17 @@ Patrick J. Roddy
         // The "normal" size of the presentation, aspect ratio will be preserved
         // when the presentation is scaled to fit different resolutions. Can be
         // specified using percentage units.
-        width: 1050,
+        width: 1280,
 
-        height: 700,
+        height: 720,
 
         // Factor of the display size that should remain empty around the content
         margin: 0.1,
+
+        // Bounds for smallest/largest possible scale to apply to content
+        minScale: 0.2,
+
+        maxScale: 4,
 
         math: {
           mathjax: 'https://cdn.jsdelivr.net/npm/mathjax@2.7.9/MathJax.js',
@@ -707,6 +697,37 @@ Patrick J. Roddy
           RevealSearch,
           RevealZoom
         ]
+      });
+    </script>
+    <script type="text/javascript">
+      // Cache DOM elements (initialized after Reveal.js is ready)
+      let slideMenu = null;
+      let logo = null;
+
+      function updateUiVisibility(slide) {
+        const isTitleSlide = slide.indexh === 0;
+
+        const display = isTitleSlide ? "none" : "block";
+
+        // Guard before setting style to prevent runtime errors
+        if (slideMenu) {
+          slideMenu.style.display = display;
+        }
+        if (logo) {
+          logo.style.display = display;
+        }
+      }
+
+      Reveal.addEventListener("ready", (event) => {
+        // Cache DOM elements once Reveal.js is ready
+        slideMenu = document.querySelector("div.slide-menu-button");
+        logo = document.querySelector("img.slide-logo");
+
+        updateUiVisibility(event);
+      });
+
+      Reveal.addEventListener("slidechanged", (event) => {
+        updateUiVisibility(event);
       });
     </script>
     <script id="quarto-html-after-body" type="application/javascript">
@@ -784,7 +805,8 @@ Patrick J. Roddy
               return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
           }
           // Inspect non-navigation links and adorn them if external
-         var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+          window.quartoDecorateExternalLinks = function (root) {
+         var links = (root || window.document).querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
           for (var i=0; i<links.length; i++) {
             const link = links[i];
             if (!isInternal(link.href)) {
@@ -793,10 +815,71 @@ Patrick J. Roddy
               if (link.dataset.originalHref !== undefined) {
                 link.href = link.dataset.originalHref;
               }
+              if (!link.classList.contains('no-external-icon')) {
                 // default icon
                 link.classList.add("external");
+              }
             }
           }
+          };
+          window.quartoDecorateExternalLinks(window.document);
+        // Esc closes the popup (WCAG 1.4.13) and focus leaving both trigger and
+        // popup closes it (WCAG 2.4.11); tippy handles neither for interactive popups.
+        const hideOnEscAndFocusOut = {
+          name: 'hideOnEscAndFocusOut',
+          defaultValue: true,
+          fn(instance) {
+            const dismiss = () => {
+              // A show scheduled by the trigger delay would otherwise reopen it
+              instance.clearDelayTimeouts();
+              instance.hide();
+            };
+            const onKeyDown = (event) => {
+              if (event.key !== 'Escape') {
+                return;
+              }
+              // Keep Esc from also reaching page handlers (e.g. reveal.js overview),
+              // except an open reveal.js slide menu, which Esc should close too.
+              // The menu handles keys only when its keyboard option is on.
+              const menuHandlesEsc = window.Reveal?.getPlugin?.('menu')?.isOpen() &&
+                window.Reveal.getConfig().menu?.keyboard !== false;
+              if (!menuHandlesEsc) {
+                event.stopPropagation();
+              }
+              if (instance.popper.contains(window.document.activeElement)) {
+                // Disabled while refocusing so the focus trigger does not reopen it
+                instance.disable();
+                instance.reference.focus();
+                instance.enable();
+              }
+              dismiss();
+            };
+            const onFocusOut = (event) => {
+              const target = event.relatedTarget;
+              if (target && !instance.reference.contains(target) &&
+                  !instance.popper.contains(target)) {
+                dismiss();
+              }
+            };
+            // On the trigger too: a click trigger (code-annotations: select) has no
+            // blur handling. Attached for the instance's lifetime so leaving the
+            // trigger also cancels a show still pending on the trigger delay.
+            instance.reference.addEventListener('focusout', onFocusOut);
+            return {
+              onShow() {
+                window.document.addEventListener('keydown', onKeyDown, true);
+                instance.popper.addEventListener('focusout', onFocusOut);
+              },
+              onHide() {
+                window.document.removeEventListener('keydown', onKeyDown, true);
+                instance.popper.removeEventListener('focusout', onFocusOut);
+              },
+              onDestroy() {
+                instance.reference.removeEventListener('focusout', onFocusOut);
+              },
+            };
+          },
+        };
         function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
           const config = {
             allowHTML: true,
@@ -810,6 +893,7 @@ Patrick J. Roddy
             interactiveBorder: 10,
             theme: 'light-border',
             placement: 'bottom-start',
+            plugins: [hideOnEscAndFocusOut],
           };
           if (contentFn) {
             config.content = contentFn;
